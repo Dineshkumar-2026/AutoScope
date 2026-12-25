@@ -70,17 +70,12 @@ The project integrates exploratory data analysis, feature engineering, supervise
 
 ### Dataset Source and Attribution
 
-- Dataset provider: GUVI educational project materials
-- Likely original dataset: 100,000 UK Used Car Data Set
-- Original publisher: Aditya Desai
-- Platform: Kaggle
-- Reported original license: CC0 (Public Domain)
-- Source: https://www.kaggle.com/datasets/adityadesai13/used-car-dataset-ford-and-mercedes
+- Dataset provider: GUVI
+- Dataset name: drivewise_data
+- Original files: 11 CSV files
 
-The dataset was provided through GUVI for educational purposes.
-Original dataset identity and redistribution permissions
-are pending final confirmation.
-
+The dataset was supplied through GUVI educational materials.
+The full raw and processed datasets are excluded from the public repository because redistribution permissions have not been verified.
 
 ## 🧹 Data Cleaning
 
@@ -484,7 +479,7 @@ git lfs pull
 
 The application requires the final and clustered datasets, fixed clustering visualization sample, trained models, preprocessing artifacts, and analytical reports in their configured directories.
 
-Public artifact availability and dataset acquisition instructions will be finalized after redistribution permissions are verified.
+Obtain the 11 original CSV files from the authorized GUVI project materials and place them in data/raw/. Run the notebooks in numerical order to regenerate the processed datasets. The public repository includes the trained XGBoost model, clustering artifacts and analytical reports.
 
 ### 7. Launch the Application
 
@@ -500,7 +495,7 @@ Required dataset files under `data/processed/` are `uk_used_cars_final.csv`, `uk
 
 ## 📸 Application Screenshots
 
-Application screenshots will be added during repository preparation.
+All eight application pages have been tested locally.
 
 ## 💼 Business Value
 
@@ -585,7 +580,7 @@ Project licensing and third-party dataset redistribution permissions are pending
 - XGBoost and SHAP: Completed
 - Streamlit application: Completed
 - Local application testing: Completed
-- GitHub documentation: Updated; publication pending
+- GitHub documentation: Published
 - Cloud deployment: Pending
 
 ---
