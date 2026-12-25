@@ -1,0 +1,75 @@
+
+# ==========================================
+# AUTOSCOPE - GIT IGNORE
+# ==========================================
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+.idea/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files and backups
+*.tmp
+*.bak
+*.log
+
+# Testing and build artifacts
+.pytest_cache/
+.mypy_cache/
+.coverage
+build/
+dist/
+*.egg-info/
+
+# Raw datasets - pending license verification
+data/raw/
+
+# Intermediate datasets
+data/processed/uk_used_cars_combined.csv
+data/processed/uk_used_cars_cleaned.csv
+
+# Training and testing artifacts
+data/processed/X_train.csv
+data/processed/X_test.csv
+data/processed/y_train.csv
+data/processed/y_test.csv
+data/processed/*.npz
+
+# Dataset-derived files - pending license verification
+data/processed/uk_used_cars_final.csv
+data/processed/uk_used_cars_clustered.csv
+reports/prediction_error_analysis.csv
+
+# Large model - temporary exclusion until LFS setup
+models/car_price_prediction_model.pkl
+
+# Advanced dataset-derived files
+data/processed/clustering_visualization_sample.csv
+reports/shap_individual_explanation.csv
+
+# Accidental temporary file
+app/views/price_prediction.p

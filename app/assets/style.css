@@ -1,0 +1,317 @@
+
+/* ==================================================
+   AUTOSCOPE - GLOBAL APPLICATION STYLING
+   Version 1.0.0
+   ================================================== */
+
+:root {
+    --background: #0B1120;
+    --surface: #111827;
+    --surface-light: #172033;
+    --primary: #38BDF8;
+    --text: #F1F5F9;
+    --muted: #94A3B8;
+    --border: #263449;
+}
+
+/* GLOBAL APPLICATION */
+
+.stApp {
+    background-color: var(--background);
+    color: var(--text);
+}
+
+/* MAIN CONTENT */
+
+.block-container {
+    max-width: 100%;
+    padding-top: 2.5rem;
+    padding-bottom: 2rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+}
+
+/* SIDEBAR */
+
+[data-testid="stSidebar"] {
+    background-color: var(--surface);
+    border-right: 1px solid var(--border);
+}
+
+[data-testid="stSidebar"] h1,
+[data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] h3 {
+    color: var(--primary);
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 5px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 8px 10px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: #1E293B;
+}
+
+/* HEADINGS AND TYPOGRAPHY */
+
+h1, h2, h3, h4 {
+    font-weight: 700;
+    letter-spacing: -0.4px;
+}
+
+h1 {
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+h2 {
+    font-size: clamp(1.3rem, 2vw, 1.8rem);
+}
+
+h3 {
+    font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+}
+
+p {
+    line-height: 1.65;
+}
+
+/* METRIC CARDS */
+
+[data-testid="stMetric"] {
+    background: linear-gradient(
+        145deg,
+        #111827,
+        #172033
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 18px;
+    min-height: 115px;
+    transition: border-color 0.2s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    border-color: var(--primary);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #CBD5E1;
+}
+
+[data-testid="stMetricValue"] {
+    color: var(--primary);
+    font-weight: 700;
+    font-size: clamp(1.15rem, 2vw, 1.8rem);
+}
+
+/* BUTTONS AND DOWNLOAD BUTTONS */
+
+.stButton > button,
+.stDownloadButton > button {
+    background: linear-gradient(
+        135deg,
+        #0369A1,
+        #1D4ED8
+    );
+
+    color: white;
+    border: 1px solid transparent;
+    border-radius: 10px;
+    font-weight: 600;
+    padding: 0.65rem 1.2rem;
+    transition: 0.2s ease;
+}
+
+.stButton > button:hover,
+.stDownloadButton > button:hover {
+    background: #075985;
+    color: white;
+    border-color: var(--primary);
+}
+
+.stButton > button:focus-visible,
+.stDownloadButton > button:focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 3px;
+}
+
+/* HERO SECTION */
+
+.autoscope-hero {
+    background: linear-gradient(
+        120deg,
+        #111827,
+        #172554,
+        #0C4A6E
+    );
+
+    padding: 32px;
+    border-radius: 18px;
+    border: 1px solid #334155;
+    margin-bottom: 24px;
+}
+
+.autoscope-title {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 800;
+    color: var(--primary);
+    margin-bottom: 8px;
+    overflow-wrap: anywhere;
+}
+
+.autoscope-subtitle {
+    font-size: clamp(1rem, 1.5vw, 1.2rem);
+    color: #CBD5E1;
+}
+
+/* INFORMATION CARDS */
+
+.autoscope-card {
+    background: linear-gradient(
+        145deg,
+        #111827,
+        #172033
+    );
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 22px;
+    margin-bottom: 15px;
+    overflow-wrap: anywhere;
+    transition: border-color 0.2s ease;
+}
+
+.autoscope-card:hover {
+    border-color: #475569;
+}
+
+/* TABS */
+
+.stTabs [data-baseweb="tab-list"] {
+    gap: 8px;
+}
+
+.stTabs [data-baseweb="tab"] {
+    padding: 12px 14px;
+    font-weight: 600;
+    border-radius: 8px 8px 0 0;
+}
+
+.stTabs [aria-selected="true"] {
+    color: var(--primary);
+    background-color: #172033;
+}
+
+/* CHARTS */
+
+[data-testid="stPlotlyChart"] {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 6px;
+}
+
+/* DATA TABLES */
+
+[data-testid="stDataFrame"] {
+    border: 1px solid var(--border);
+    border-radius: 10px;
+}
+
+/* EXPANDERS */
+
+[data-testid="stExpander"] {
+    border-radius: 10px;
+}
+
+/* ALERTS */
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+/* FOOTER */
+
+.autoscope-footer {
+    text-align: center;
+    color: var(--muted);
+    font-size: 13px;
+    padding: 22px 0;
+    margin-top: 30px;
+    border-top: 1px solid var(--border);
+}
+
+/* DIVIDERS */
+
+hr {
+    border-color: var(--border);
+}
+
+/* SCROLLBAR */
+
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+    background: #334155;
+    border-radius: 8px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #475569;
+}
+
+/* RESPONSIVE LAYOUT */
+
+@media screen and (max-width: 768px) {
+
+    .block-container {
+        padding-left: 1rem;
+        padding-right: 1rem;
+        padding-top: 2rem;
+    }
+
+    .autoscope-hero {
+        padding: 20px;
+    }
+
+    .autoscope-card {
+        padding: 16px;
+    }
+
+    [data-testid="stMetric"] {
+        padding: 12px;
+        min-height: 95px;
+    }
+
+    .stTabs [data-baseweb="tab"] {
+        padding: 8px;
+        font-size: 12px;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .autoscope-card,
+    [data-testid="stMetric"],
+    .stButton > button,
+    .stDownloadButton > button {
+        transition: none;
+    }
+}
+
+/* END OF AUTOSCOPE STYLING */
